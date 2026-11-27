@@ -25,4 +25,6 @@ python3 scripts/skill_publish_check.py verify <暂存目录>
 
 ## 许可
 
-MIT
+**允许个人自用，禁止商业使用。**
+
+详见 [LICENSE](LICENSE)：可免费自用、修改与传播，但未取得书面许可不得用于任何商业目的（含在商业产品/服务中集成、调用或有偿提供）。
